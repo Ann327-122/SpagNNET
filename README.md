@@ -1,6 +1,6 @@
 # SpagNNET
 
-#### The ___SpagNNET Polymorphic Adaptively Gated Neural Network with Emergent Topology.___
+#### The ___SpagNNET Polymorphic and Adaptively Gated Neural Network with Emergent Topology.___
 
 ---
 
