@@ -175,6 +175,7 @@ class NeuralNetwork():
             ## Ok, maybe like... general neurones have a 'confidence score', and if it drops to low on an output, before they return it they will try to recall some data from here, ##
             ## then use it as an input along with the one that was bad...? or just the weights... or maybe it does a seperate thing where it JUST- ###
             ## -Recalls, then changes the _weights_ based on the recollection, and then regenerates the output from the original input it was using before. ##
+            ## Yeah, I think I'll use confidence threshhold system.... ##
             
         
             
